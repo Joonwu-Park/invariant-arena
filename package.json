@@ -1,0 +1,20 @@
+{
+  "name": "invariant-arena",
+  "version": "1.0.0",
+  "description": "CS424 Invariant Arena",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs",
+    "dev": "node serve.mjs",
+    "start": "node serve.mjs",
+    "bench": "node scripts/benchmark.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "z3-solver": "^5.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
